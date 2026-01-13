@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AccessibilityService</string>
+    <string name="accessibility_service_description">Сервис для поддержания приложения на переднем плане</string>
+</resources>
